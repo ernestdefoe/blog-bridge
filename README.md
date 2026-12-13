@@ -34,17 +34,18 @@ the staff groups that should have it.
 ## Good to know
 
 - **Only the opening post is promoted.** Replies stay on the forum.
+- **Only public discussions can be promoted.** The blog is public, so the discussion and its opening post must be readable by guests. A private, restricted or unapproved one is refused with: "Only a discussion guests can read can go on the blog. This one is private, restricted or awaiting approval."
 - **Unconfigured is safe.** Until the URL and key are set, promoting stops with a message saying so rather than failing quietly.
 
 ## Installation
 
 ```bash
 composer require ernestdefoe/blog-bridge
-php flarum migrate
+php flarum extension:enable ernestdefoe-blog-bridge
 php flarum cache:clear
 ```
 
-Then enable **Blog Bridge** in the admin panel.
+Enabling runs Blog Bridge's migrations; you can enable it in the admin panel instead of with the command.
 
 ## Updating
 

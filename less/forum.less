@@ -39,3 +39,14 @@
     transform: translateX(2px);
   }
 }
+
+// Right-to-left: the backlink arrow points the reading direction, and its hover nudge goes that way too.
+.BlogBacklink:dir(rtl) {
+  .BlogBacklink-arrow {
+    transform: scaleX(-1);
+  }
+
+  &:hover .BlogBacklink-arrow {
+    transform: scaleX(-1) translateX(2px);
+  }
+}
